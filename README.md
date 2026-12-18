@@ -1,5 +1,5 @@
 ### Hi there 👋
-- My name is Carlos
+- My name is Charles
 - 🔭 I’m currently working on different things (mostly school projects)
 - 🌱 I’m currently learning Java, PHP, JS, Python, Ruby, etc..
 
