@@ -1,6 +1,6 @@
 ### Hi, I'm Charles 👋
 
-I'm a second-year Mastère student in Software Expertise and Architecture at [ESI Med](https://github.com/esimedproject). I enjoy building useful applications and interactive software, from business tools to games.
+I'm a second-year Mastère student in Software Expertise and Architecture at [Esimed](https://github.com/esimedproject). I enjoy building useful applications and interactive software, from business tools to games.
 
 ## What I work on
 
